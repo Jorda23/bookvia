@@ -19,7 +19,7 @@ export default function App() {
             <Stack direction="row" spacing={1.5} alignItems="center">
               <Box sx={{ width: 40, height: 40, borderRadius: '50%', bgcolor: 'primary.main', color: 'secondary.light', display: 'grid', placeItems: 'center' }}><MdSpa size={18} /></Box>
               <Box>
-                <Typography sx={{ fontFamily: '"Cormorant Garamond", Georgia, serif', fontSize: 24, fontWeight: 600, lineHeight: 1 }}>Estudio Citas</Typography>
+                <Typography sx={{ fontFamily: 'Roboto, Arial, sans-serif', fontSize: 24, fontWeight: 600, lineHeight: 1 }}>Estudio Citas</Typography>
                 <Typography variant="caption" sx={{ letterSpacing: 2, textTransform: 'uppercase', color: 'text.secondary' }}>Reservas &amp; Consultas</Typography>
               </Box>
             </Stack>
@@ -40,7 +40,7 @@ export default function App() {
               <Typography variant="h1" sx={{ maxWidth: 720, fontSize: { xs: 42, sm: 64 }, fontWeight: 600, lineHeight: 1.08 }}>Tu momento, reservado con la atención que merece.</Typography>
               <Typography sx={{ mt: 2.5, maxWidth: 620, color: '#e6e2d9', fontSize: { xs: 16, sm: 18 }, lineHeight: 1.7 }}>Elige tu servicio, escoge el horario ideal y confirma con un anticipo. Recibirás un recordatorio antes de tu visita.</Typography>
               <Stack direction="row" spacing={{ xs: 2, sm: 5 }} sx={{ mt: 4, pt: 3, maxWidth: 520, borderTop: '1px solid #ffffff22' }}>
-                {[['30 min', 'Consulta inicial'], ['20%', 'Anticipo flexible'], ['24 h', 'Recordatorio previo']].map(([big, small]) => <Box key={small}><Typography sx={{ fontFamily: '"Cormorant Garamond", Georgia, serif', fontSize: 28, color: '#d9bd84', fontWeight: 600 }}>{big}</Typography><Typography variant="caption" sx={{ color: '#d6d2c9' }}>{small}</Typography></Box>)}
+                {[['30 min', 'Consulta inicial'], ['20%', 'Anticipo flexible'], ['24 h', 'Recordatorio previo']].map(([big, small]) => <Box key={small}><Typography sx={{ fontFamily: 'Roboto, Arial, sans-serif', fontSize: 28, color: '#d9bd84', fontWeight: 600 }}>{big}</Typography><Typography variant="caption" sx={{ color: '#d6d2c9' }}>{small}</Typography></Box>)}
               </Stack>
             </Container>
           </Box>
@@ -53,7 +53,7 @@ export default function App() {
         </Container>}
       </Box>
 
-      <Box component="footer" sx={{ bgcolor: 'white', borderTop: '1px solid #eeece7' }}><Container maxWidth="lg"><Stack direction={{ xs: 'column', sm: 'row' }} spacing={1} justifyContent="space-between" alignItems="center" sx={{ py: 3 }}><Typography sx={{ fontFamily: '"Cormorant Garamond", Georgia, serif', fontSize: 20, fontWeight: 600 }}>Estudio Citas</Typography><Typography variant="caption" color="text.secondary">Reservas con anticipo y recordatorios automáticos.</Typography></Stack></Container></Box>
+      <Box component="footer" sx={{ bgcolor: 'white', borderTop: '1px solid #eeece7' }}><Container maxWidth="lg"><Stack direction={{ xs: 'column', sm: 'row' }} spacing={1} justifyContent="space-between" alignItems="center" sx={{ py: 3 }}><Typography sx={{ fontFamily: 'Roboto, Arial, sans-serif', fontSize: 20, fontWeight: 600 }}>Estudio Citas</Typography><Typography variant="caption" color="text.secondary">Reservas con anticipo y recordatorios automáticos.</Typography></Stack></Container></Box>
     </Box>
   );
 }

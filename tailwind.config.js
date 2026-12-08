@@ -4,8 +4,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Instrument Sans"', 'Inter', 'system-ui', 'sans-serif'],
-        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['Roboto', 'Arial', 'sans-serif'],
+        display: ['Roboto', 'Arial', 'sans-serif'],
       },
       letterSpacing: {
         widest2: '0.2em',
